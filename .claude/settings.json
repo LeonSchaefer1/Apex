@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Gateway",
+      "mcp__Composio",
+      "mcp__Microsoft_365"
+    ]
+  }
+}
